@@ -7,6 +7,9 @@ LUXORA is a modern and responsive e-commerce frontend application developed as p
 LUXORA provides a smooth online shopping experience with product browsing, searching, filtering, product details, wishlist, shopping cart, authentication, and checkout functionality.
 
 The project focuses on creating a clean, responsive, and user-friendly e-commerce interface using modern frontend technologies.
+# LUXORA – Modern E-Commerce Website
+
+[🌐 Live Demo](https://luxora-ecommerce-kappa.vercel.app/) | [💻 GitHub Repository](https://github.com/mishraruchi877-netizen/luxora-ecommerce)
 
 ## ✨ Features
 
